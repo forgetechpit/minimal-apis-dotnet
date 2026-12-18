@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/MinimalApisDemo/MinimalApisDemo.csproj" />
+  <Project Path="tests/MinimalApisDemo.Tests/MinimalApisDemo.Tests.csproj" />
+</Solution>
